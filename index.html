@@ -4,21 +4,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Reckoning Machines | Financial intelligence for the AI era.</title>
-    <meta name="description" content="We build financial models, research software and investment systems that help institutions make better decisions with AI.">
+    <meta name="description" content="We build financial models, research software and investment systems for institutional investors and corporate finance teams.">
     <meta property="og:title" content="Reckoning Machines | Financial intelligence for the AI era.">
-    <meta property="og:description" content="We build financial models, research software and investment systems that help institutions make better decisions with AI.">
+    <meta property="og:description" content="We build financial models, research software and investment systems for institutional investors and corporate finance teams.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://reckoningmachines.com">
     <meta property="og:image" content="https://reckoningmachines.com/og-card.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Reckoning Machines | Financial intelligence for the AI era.">
-    <meta name="twitter:description" content="We build financial models, research software and investment systems that help institutions make better decisions with AI.">
+    <meta name="twitter:description" content="We build financial models, research software and investment systems for institutional investors and corporate finance teams.">
     <meta name="twitter:image" content="https://reckoningmachines.com/og-card.png">
     <link rel="stylesheet" href="/fonts/fonts.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 </head>
-<body>
+<body class="home">
     <a class="skip" href="#main">Skip to content</a>
     <header class="top">
         <div class="container top-inner">
@@ -29,9 +29,8 @@
             <nav class="top-nav" aria-label="Primary">
                 <a class="anchor" href="#built">Products</a>
                 <a class="anchor" href="#advisory">Advisory</a>
-                <a class="anchor" href="#point-of-view">Point of view</a>
                 <a class="anchor" href="#about">About</a>
-                <a class="anchor" href="#writing">Writing</a>
+                <a class="anchor" href="#writing">Research</a>
                 <a class="cta" href="#contact">Contact</a>
             </nav>
         </div>
@@ -41,84 +40,41 @@
         <section class="hero" aria-labelledby="hero-title">
             <div class="container">
                 <div class="hero-copy">
-                    <p class="eyebrow">Reckoning Machines</p>
                     <h1 id="hero-title">Financial intelligence for the AI era.</h1>
-                    <p class="lede">We build financial models, research software and investment systems that help institutions make better decisions with AI.</p>
-                    <a class="hero-link" href="#built">Explore our products</a>
+                    <p class="lede">We build financial models, research software and investment systems for institutional investors and corporate finance teams.</p>
+                    <p class="hero-detail">As AI makes software and analysis cheaper, established financial knowledge becomes increasingly valuable.</p>
+                    <div class="hero-actions">
+                        <a class="brass-button" href="#built">Explore our products</a>
+                        <a class="hero-link" href="#contact">Work with us</a>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section id="built" class="movement" aria-labelledby="built-title">
             <div class="container">
-                <p class="eyebrow">Built by Reckoning Machines</p>
                 <h2 id="built-title">Our products</h2>
-                <article class="product-feature" aria-labelledby="iris-title">
-                    <div class="product-copy">
-                        <h3 id="iris-title"><a href="https://irisos.dev">IRIS</a></h3>
+                <div class="columns products">
+                    <article class="column">
+                        <a class="product-visual" href="./iris-claude-experiment-approval.png"><img src="./iris-claude-experiment-approval.png" alt="IRIS financial model in Excel with Claude proposing a forecast change for analyst approval"></a>
+                        <h3 id="iris-title">IRIS</h3>
                         <p class="product-tagline">Ask the whole book.</p>
-                        <p>IRIS publishes institutional financial models built by investors and designed for AI. We reconstruct each company’s financial history and model the relationships that drive earnings. Your analysts start with a working model in Excel and can spend their time on the assumptions where they have a view.</p>
-                        <p>Suppose your team expects interest rates to fall. Ask Claude which banks in the portfolio are most exposed. Each bank’s model calculates the earnings impact using its own assumptions about how quickly loan yields and deposit costs will fall.</p>
-                        <p>If your analyst expects one bank to cut deposit rates more slowly, they can test that assumption, review the effect on earnings and decide whether to change their estimate in Excel.</p>
+                        <p>We publish institutional financial models built by investors and designed for AI. An analyst can ask how falling interest rates would affect earnings across a portfolio of banks and get answers calculated using each bank’s own financial model.</p>
+                        <p>We establish the financial relationships that drive earnings so your analysts can concentrate on developing differentiated expectations about the future.</p>
                         <p>Your team owns the forecast.</p>
-                        <a class="card-link" href="https://irisos.dev">Explore IRIS at irisos.dev</a>
-                    </div>
-                    <figure class="plate plate-iris">
-                        <div class="plate-window">
-                            <a href="./iris-claude-experiment-approval.png" target="_blank" rel="noopener" aria-label="Open the IRIS screenshot at full size">
-                                <img src="./iris-claude-experiment-approval.png" width="3454" height="1822" alt="A quarterly operating model open in Excel with Claude alongside, proposing a change to one forecast driver and returning an approval link, nothing run yet">
-                            </a>
-                        </div>
-                        <figcaption class="plate-label"><span>Excel</span><span>Claude alongside</span></figcaption>
-                    </figure>
-                </article>
-                <article class="product-feature">
-                    <div class="product-copy">
-                        <h3><a href="/compiler/">cc — Context Compiler</a></h3>
+                        <p class="product-access">Institutional subscription. Contact us about pilot access.</p>
+                        <a class="card-link" href="https://irisos.dev">Explore IRIS</a>
+                    </article>
+                    <article class="column">
+                        <a class="product-visual" href="./compiler/architecture.jpg"><img src="./compiler/architecture.jpg" alt="Context Compiler illustration tracing a figure from a financial filing to a research finding"></a>
+                        <h3>Context Compiler</h3>
                         <p class="product-tagline">Build the knowledge base as you use it.</p>
-                        <p>Make established knowledge more useful to AI. Context Compiler is a small Python library that lets a research agent start with findings your analysts have already checked. When we extended our deposit-cost analysis from Regions to KeyCorp, the compiler applied the same definitions and calculation checks to a new bank’s filings. Each figure linked back to its source.</p>
-                        <a class="card-link" href="/compiler/">Explore cc</a>
-                    </div>
-                    <figure class="compiler-drawing">
-                        <a href="./compiler/architecture.jpg" target="_blank" rel="noopener" aria-label="Open the Context Compiler architectural drawing at full size">
-                            <img src="./compiler/architecture.jpg" width="1881" height="836" alt="A highlighted filing cell passes through four compiler layers. A brass line connects the cell, its dependencies and a row in the compiled context.">
-                        </a>
-                        <figcaption>
-                            <dl class="compiler-stages">
-                                <div><dt>Source evidence</dt><dd>Quarterly filing, earnings release, broker estimates, transcript</dd></div>
-                                <div><dt>Compiler</dt><dd>Meaning, authority, dependencies, Attention</dd></div>
-                                <div><dt>Context</dt><dd>Required and supporting evidence, coverage, source handles</dd></div>
-                            </dl>
-                            <p class="compiler-caption">In the investment example, a reported deposit cost travels with the interest expense and average deposit balances it is computed from. Each selected figure links to its source.</p>
-                        </figcaption>
-                    </figure>
-                </article>
-                <article class="card research-workspace">
-                    <figure class="plate plate-arh">
-                        <div class="plate-window">
-                            <a href="./dialog-workspace.png" target="_blank" rel="noopener" aria-label="Open the Dialog workspace screenshot at full size">
-                                <img src="./dialog-workspace.png" width="3366" height="1756" alt="The Dialog workspace mid-run on a synthetic desk, showing paper NAV, cash, holdings and fees, one active strategy and one rejected with the reasons it failed admission, the next cycle's questions, and the research units committed">
-                            </a>
-                        </div>
-                        <figcaption class="plate-label"><span>Dialog</span><span>Paper book</span></figcaption>
-                    </figure>
-                    <div>
-                        <h3>Adaptive Research Harness | DIALOG</h3>
-                        <p>The Adaptive Research Harness holds research agents to account for what they try, and Dialog is the trading desk that runs on it.</p>
-                        <ul class="card-list">
-                            <li>Research agents now produce more ideas than a team can check, and the best-looking result of many attempts is not the same as one that will hold up.</li>
-                            <li>ARH writes each attempt to the record before the next can start, with its question, its reserved budget, its result and its failures, so the count of attempts is a fact of the record rather than a recollection.</li>
-                            <li>A separate evaluator checks each proposed conclusion, and a result enters the accepted record only under rules the owner has set.</li>
-                            <li>Rejected work stays in the record, so the next researcher sees the failed variants and the decisions behind what was accepted.</li>
-                            <li>Researchers and evaluators can be replaced while the acceptance rules stay in place, so a team can change its agents without losing what it has learned.</li>
-                            <li>Dialog puts the harness to work on a paper desk. Competing research approaches develop hypotheses, an independent evaluator checks them, and the strategies that pass share one portfolio with orders, fills, cash and fees accounted for.</li>
-                        </ul>
-                        <p>Budget makes the search visible and separate acceptance makes the result accountable, so when a strategy is challenged the history shows how much searching it took to find it and why it was accepted.</p>
-                        <p class="status">Open prototypes on GitHub. Synthetic data and paper execution.</p>
-                        <a class="card-link" href="https://github.com/reckoning-machines/adaptive-research-harness">View ARH on GitHub <span aria-hidden="true">-&gt;</span></a>
-                        <a class="card-link" href="https://github.com/reckoning-machines/dialog">View DIALOG on GitHub <span aria-hidden="true">-&gt;</span></a>
-                    </div>
-                </article>
+                        <p>Context Compiler lets AI research agents build on findings your analysts have already checked. Each finding stays connected to its evidence, so the next inquiry can start there.</p>
+                        <p>In <a class="study-link" href="/compiler/results/#downstream-benchmark">one benchmark of 18 investment research questions</a>, Context Compiler produced 16 fully supported answers. Hybrid retrieval produced eight.</p>
+                        <p class="product-access">Available for enterprise integration and licensing.</p>
+                        <a class="card-link" href="/compiler/">Explore Context Compiler</a>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -126,26 +82,20 @@
             <div class="container">
                 <p class="eyebrow">Advisory</p>
                 <h2 id="advisory-title">We solve forecasting problems.</h2>
-                <p class="intro">Financial and investment systems built by an investor who understands the engineering. We run each system alongside your team until handover.</p>
+                <p class="intro">We design and build financial systems for investment firms and corporate finance teams. You work directly with Jed Gore, CFA, a former portfolio manager and software engineer, from design through implementation.</p>
                 <div class="columns">
                     <div class="column">
                         <h3>Investment firms</h3>
-                        <p>We have twice built a systematic equity platform and taken it through to live trading. The most recent one carries portfolio construction, optimization, order management and execution, with an LLM runner making about 11,000 calls per cycle inside the data pipeline. For a fundamental research team the same engineering puts AI models inside the research process with IRIS.</p>
+                        <p class="service-line">Fundamental research systems, AI integration, portfolio construction and trading infrastructure.</p>
+                        <p>We built two systematic equity platforms and took both into live trading. The more recent platform integrates portfolio construction, optimization, order management and execution with an AI-enabled financial data pipeline.</p>
                     </div>
                     <div class="column">
                         <h3>Corporate finance and FP&amp;A</h3>
-                        <p>For a global payments company we built the profitability and unit-economics model for a new product and paired it with Monte Carlo scenario analysis. A large pharmaceutical company needed a way to decide which AI-enabled commercial investments to fund and which to test first. We built that decision framework on Monte Carlo and value-of-information analysis.</p>
+                        <p class="service-line">Financial forecasting, unit economics, scenario analysis and capital allocation.</p>
+                        <p>For a global payments company, we modeled a new product’s profitability and unit economics under Monte Carlo scenarios. For a pharmaceutical company, we built a decision framework using Monte Carlo and value-of-information analysis to evaluate which commercial investments to fund and which to test first.</p>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <section id="point-of-view" class="movement" aria-labelledby="pov-title">
-            <div class="container">
-                <p class="eyebrow">Point of view</p>
-                <h2 id="pov-title">As code gets cheaper, context and control matter more.</h2>
-                <p class="pov-body">AI makes it easier to build and run forecasts, tests, and research agents. At scale, teams need to know which assumptions and evidence produced each result, what changed, and why a conclusion was accepted.</p>
-                <p class="pull">AI that proposes, a record of what it proposed, and a person who decides.</p>
+                <a class="posts-link" href="#contact">Contact us to discuss an engagement</a>
             </div>
         </section>
 
@@ -162,29 +112,32 @@
 
         <section id="writing" class="movement" aria-labelledby="writing-title">
             <div class="container">
-                <p class="eyebrow">Writing</p>
-                <h2 id="writing-title">Ideas argued in public before they ship:</h2>
-                <p class="intro">Essays and worked examples behind our products and advisory practice.</p>
-                <ul class="posts">
-                    <li><a href="./ai-debt-case-study.html"><span class="post-date">Case study</span><span class="post-title">Where Does AI-Related Debt Exposure Sit?</span><span class="post-sub">A CoreWeave inquiry follows financing obligations from the model to the evidence needed for an investment view.</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/financial-models-designed-for-ai"><span class="post-date">Nov 2026</span><span class="post-title">Financial Models Designed for AI</span><span class="post-sub">What happens when we stop asking AI to understand spreadsheets and start building financial models designed to be understood by AI?</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/why-i-wrote-context-compiler"><span class="post-date">Nov 2026</span><span class="post-title">Why I Wrote Context Compiler</span><span class="post-sub">Can an AI-enabled investment research process accumulate knowledge?</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/the-hidden-tax-of-stateful-software"><span class="post-date">Nov 2026</span><span class="post-title">The Hidden Tax of Stateful Software Architecture</span><span class="post-sub">Agentic software needs stronger controls over state, but that should not mean more work for the user.</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/coding-agents-have-harnesses-why"><span class="post-date">Nov 2026</span><span class="post-title">Coding Agents Have Harnesses. Why Not Research Agents?</span><span class="post-sub">AI makes research cheap, the valuable layer moves from generating ideas to filtering what survives.</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/the-cost-of-building-a-model-just"><span class="post-date">Oct 2026</span><span class="post-title">The Cost of Building a Model Just Collapsed</span><span class="post-sub">AI is making sophisticated analytical models economical for problems that previously didn't justify building one. Now what?</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/things-i-learned-integrating-llms"><span class="post-date">Sep 2026</span><span class="post-title">Things I learned integrating LLMs into critical financial workflows</span><span class="post-sub">Computers only do what you tell them to.</span></a></li>
-                    <li><a href="https://reckoningmachines.substack.com/p/the-missing-layer-in-investment-ai"><span class="post-date">Aug 2026</span><span class="post-title">The Missing Layer in Investment AI</span><span class="post-sub">AI Isn't the Product. Process Is.</span></a></li>
-                </ul>
-                <a class="posts-link" href="https://reckoningmachines.substack.com/">Read on Substack <span aria-hidden="true">-&gt;</span></a>
+                <h2 id="writing-title">Research and writing</h2>
+                <p class="intro" id="point-of-view">As code gets cheaper, context and control matter more. AI that proposes, a record of what it proposed, and a person who decides.</p>
+                <div class="columns">
+                    <div class="column research-links">
+                        <h3>Open-source prototypes</h3>
+                        <p>The <a href="https://github.com/reckoning-machines/adaptive-research-harness">Adaptive Research Harness</a> records what research agents try, including failed experiments. <a href="https://github.com/reckoning-machines/dialog">DIALOG</a> uses the harness to evaluate trading strategies on a paper desk. Both prototypes use synthetic data.</p>
+                    </div>
+                    <div class="column research-links">
+                        <h3>Selected writing</h3>
+                        <ul>
+                            <li><a href="./ai-debt-case-study.html">Where Does AI-Related Debt Exposure Sit?</a></li>
+                            <li><a href="https://reckoningmachines.substack.com/p/financial-models-designed-for-ai">Financial Models Designed for AI</a></li>
+                            <li><a href="https://reckoningmachines.substack.com/p/why-i-wrote-context-compiler">Why I Wrote Context Compiler</a></li>
+                        </ul>
+                        <a class="card-link" href="https://reckoningmachines.substack.com/">More writing on Substack</a>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="contact" class="movement" aria-labelledby="contact-title">
             <div class="container">
                 <p class="eyebrow">Contact</p>
-                <h2 id="contact-title">One email starts it.</h2>
-                <p class="contact-body">Talk to us about integrating cc into your evidence workflow, bringing IRIS to your research team, or building a forecasting system.</p>
-                <a class="brass-button" href="mailto:jedgore@reckoningmachines.com?subject=Reckoning%20Machines%20inquiry">Email Reckoning Machines <span aria-hidden="true">-&gt;</span></a>
+                <h2 id="contact-title">Work with us.</h2>
+                <p class="contact-body">Contact Jed Gore to discuss an advisory engagement, an IRIS subscription for your research team or enterprise licensing for Context Compiler.</p>
+                <a class="brass-button" href="mailto:jedgore@reckoningmachines.com?subject=Reckoning%20Machines%20inquiry">Email Jed Gore</a>
             </div>
         </section>
     </main>
