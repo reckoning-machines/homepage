@@ -210,7 +210,7 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
 .study-link { text-decoration: underline; text-underline-offset: 3px; }
 .column .service-line { color: var(--ink); }
 .products h3 { border-top: 0; width: 100%; font-size: clamp(30px, 3vw, 40px); }
-.products .product-tagline { margin-top: 2px; font: italic 24px/1.25 var(--font-serif); color: var(--brass); }
+#built .product-tagline { margin-top: 2px; font: italic 24px/1.25 var(--font-serif); color: var(--brass); }
 .products .product-access { margin-top: auto; padding-top: 22px; font-size: 14px; }
 .research-links ul { list-style: none; margin-top: 14px; }
 .research-links li + li { margin-top: 8px; }
