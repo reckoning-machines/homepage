@@ -72,6 +72,7 @@ img { display: block; max-width: 100%; height: auto; }
 .movement p { font-size: 16.5px; color: var(--ink-dim); }
 
 /* advisory: two audiences side by side */
+#advisory-title { max-width: 39ch; text-wrap: balance; }
 .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 56px; margin-top: 56px; }
 .column h3 { font-family: var(--font-serif); font-weight: 400; font-size: 24px; letter-spacing: -0.01em; color: var(--ink); padding-top: 18px; border-top: 1px solid var(--line); }
 .column p { margin-top: 14px; }
