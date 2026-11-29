@@ -53,10 +53,29 @@
             <div class="container">
                 <p class="eyebrow">Built by Reckoning Machines</p>
                 <h2 id="built-title">Our products</h2>
-                <article class="compiler-feature">
-                    <div class="compiler-copy">
+                <article class="product-feature" aria-labelledby="iris-title">
+                    <div class="product-copy">
+                        <h3 id="iris-title"><a href="https://irisos.dev">IRIS</a></h3>
+                        <p class="product-tagline">Ask the whole book.</p>
+                        <p>IRIS publishes institutional financial models built by investors and designed for AI. We reconstruct each company’s financial history and model the relationships that drive earnings. Your analysts start with a working model in Excel and can spend their time on the assumptions where they have a view.</p>
+                        <p>Suppose your team expects interest rates to fall. Ask Claude which banks in the portfolio are most exposed. Each bank’s model calculates the earnings impact using its own assumptions about how quickly loan yields and deposit costs will fall.</p>
+                        <p>If your analyst expects one bank to cut deposit rates more slowly, they can test that assumption, review the effect on earnings and decide whether to change their estimate in Excel.</p>
+                        <p>Your team owns the forecast.</p>
+                        <a class="card-link" href="https://irisos.dev">Explore IRIS at irisos.dev</a>
+                    </div>
+                    <figure class="plate plate-iris">
+                        <div class="plate-window">
+                            <a href="./iris-claude-experiment-approval.png" target="_blank" rel="noopener" aria-label="Open the IRIS screenshot at full size">
+                                <img src="./iris-claude-experiment-approval.png" width="3454" height="1822" alt="A quarterly operating model open in Excel with Claude alongside, proposing a change to one forecast driver and returning an approval link, nothing run yet">
+                            </a>
+                        </div>
+                        <figcaption class="plate-label"><span>Excel</span><span>Claude alongside</span></figcaption>
+                    </figure>
+                </article>
+                <article class="product-feature">
+                    <div class="product-copy">
                         <h3><a href="/compiler/">cc — Context Compiler</a></h3>
-                        <p class="compiler-tagline">Build the knowledge base as you use it.</p>
+                        <p class="product-tagline">Build the knowledge base as you use it.</p>
                         <p>Make established knowledge more useful to AI. Context Compiler is a small Python library that lets a research agent start with findings your analysts have already checked. When we extended our deposit-cost analysis from Regions to KeyCorp, the compiler applied the same definitions and calculation checks to a new bank’s filings. Each figure linked back to its source.</p>
                         <a class="card-link" href="/compiler/">Explore cc</a>
                     </div>
@@ -74,32 +93,16 @@
                         </figcaption>
                     </figure>
                 </article>
-                <div class="cards">
-                    <article class="card">
-                        <figure class="plate plate-iris">
-                            <div class="plate-window">
-                                <a href="./iris-claude-experiment-approval.png" target="_blank" rel="noopener" aria-label="Open the IRIS screenshot at full size">
-                                    <img src="./iris-claude-experiment-approval.png" width="3454" height="1822" alt="A quarterly operating model open in Excel with Claude alongside, proposing a change to one forecast driver and returning an approval link, nothing run yet">
-                                </a>
-                            </div>
-                            <figcaption class="plate-label"><span>Excel</span><span>Claude alongside</span></figcaption>
-                        </figure>
-                        <h3>IRIS</h3>
-                        <p class="card-tagline">Ask the whole book.</p>
-                        <p>We publish institutional financial models built by investors and designed for AI. An analyst can ask how falling interest rates would affect earnings across a portfolio of banks and get answers calculated using each bank’s own financial model.</p>
-                        <p>We perform the foundational financial research so your analysts can focus on developing differentiated expectations about the future.</p>
-                        <p>Your team owns the forecast.</p>
-                        <a class="card-link" href="https://irisos.dev">Explore IRIS at irisos.dev</a>
-                    </article>
-                    <article class="card">
-                        <figure class="plate plate-arh">
-                            <div class="plate-window">
-                                <a href="./dialog-workspace.png" target="_blank" rel="noopener" aria-label="Open the Dialog workspace screenshot at full size">
-                                    <img src="./dialog-workspace.png" width="3366" height="1756" alt="The Dialog workspace mid-run on a synthetic desk, showing paper NAV, cash, holdings and fees, one active strategy and one rejected with the reasons it failed admission, the next cycle's questions, and the research units committed">
-                                </a>
-                            </div>
-                            <figcaption class="plate-label"><span>Dialog</span><span>Paper book</span></figcaption>
-                        </figure>
+                <article class="card research-workspace">
+                    <figure class="plate plate-arh">
+                        <div class="plate-window">
+                            <a href="./dialog-workspace.png" target="_blank" rel="noopener" aria-label="Open the Dialog workspace screenshot at full size">
+                                <img src="./dialog-workspace.png" width="3366" height="1756" alt="The Dialog workspace mid-run on a synthetic desk, showing paper NAV, cash, holdings and fees, one active strategy and one rejected with the reasons it failed admission, the next cycle's questions, and the research units committed">
+                            </a>
+                        </div>
+                        <figcaption class="plate-label"><span>Dialog</span><span>Paper book</span></figcaption>
+                    </figure>
+                    <div>
                         <h3>Adaptive Research Harness | DIALOG</h3>
                         <p>The Adaptive Research Harness holds research agents to account for what they try, and Dialog is the trading desk that runs on it.</p>
                         <ul class="card-list">
@@ -114,8 +117,8 @@
                         <p class="status">Open prototypes on GitHub. Synthetic data and paper execution.</p>
                         <a class="card-link" href="https://github.com/reckoning-machines/adaptive-research-harness">View ARH on GitHub <span aria-hidden="true">-&gt;</span></a>
                         <a class="card-link" href="https://github.com/reckoning-machines/dialog">View DIALOG on GitHub <span aria-hidden="true">-&gt;</span></a>
-                    </article>
-                </div>
+                    </div>
+                </article>
             </div>
         </section>
 
