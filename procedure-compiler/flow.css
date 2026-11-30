@@ -8,32 +8,24 @@
 
 .procedure-flow {
     max-width: 48rem;
-    margin: 2rem 0 0;
-    padding: .75rem;
-    border: 1px solid #323232;
-    border-radius: .75rem;
-    background: #0e0e0e;
-    color: #ededed;
+    margin-top: 2rem;
+    padding-block: 1.5rem;
+    border-block: 1px solid var(--line);
+}
+
+.flow-input {
     text-align: center;
-    font: 400 .875rem/1.4 var(--font-sans);
+    font: italic 1.25rem/1.3 var(--font-serif);
+    color: var(--brass);
+    margin-bottom: .75rem;
 }
 
-.procedure-flow .flow-node {
-    display: grid;
-    align-content: center;
-    gap: .375rem;
-    min-height: 3.25rem;
-    padding: .875rem .625rem;
-    border: 1px solid #323232;
-    border-radius: .5rem;
-}
+.procedure-flow .ecosystem-execution p { color: var(--ink-dim); }
+.procedure-flow .ecosystem-map { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.5rem; }
+.procedure-flow dt { margin-bottom: .5rem; }
+.procedure-flow .ecosystem-outcome { margin-top: 0; }
 
-.procedure-flow strong { font-size: 1rem; font-weight: 600; }
-.procedure-flow .flow-node span, .procedure-flow .flow-arrow { color: #ccc; }
-.procedure-flow .flow-arrow { display: block; line-height: 2.625rem; }
-.procedure-flow .flow-outputs { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; }
-.procedure-flow .flow-outputs .flow-node { padding-block: .625rem; }
-
-@media (max-width: 36rem) {
-    .procedure-flow .flow-outputs { grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+    .flow-input { text-align: left; padding-left: 18px; }
+    .procedure-flow .ecosystem-outcome { margin-top: .75rem; }
 }

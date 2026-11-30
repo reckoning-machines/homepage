@@ -31,25 +31,22 @@
             <p class="compiler-intro">When you revise the prompt, PC preserves what remains valid and regenerates what needs to change.</p>
             <p class="compiler-intro">We estimate <strong>20–50% token savings</strong> on large, unstructured prompts.</p>
             <figure class="procedure-flow" aria-label="Procedure compilation flow">
-                <div class="flow-node"><strong>Source + rulings + host contract</strong></div>
-                <span class="flow-arrow" aria-hidden="true">↓</span>
-                <div class="flow-node">
-                    <strong>Generic translation prompt</strong>
-                    <span>LLM proposes executable semantics</span>
+                <div class="flow-input">Source + rulings + host contract</div>
+                <div class="ecosystem-execution">
+                    <h3>Generic translation prompt</h3>
+                    <p>LLM proposes executable semantics</p>
                 </div>
-                <span class="flow-arrow" aria-hidden="true">↓</span>
-                <div class="flow-outputs">
-                    <div class="flow-node">
-                        <strong>Generated artifacts</strong>
-                        <span>Code, residual prompts, correspondence index</span>
+                <dl class="ecosystem-map">
+                    <div>
+                        <dt>Generated artifacts</dt>
+                        <dd>Code, residual prompts, correspondence index</dd>
                     </div>
-                    <div class="flow-node">
-                        <strong>Adjudication request</strong>
-                        <span>Unresolved material ambiguity</span>
+                    <div>
+                        <dt>Adjudication request</dt>
+                        <dd>Unresolved material ambiguity</dd>
                     </div>
-                </div>
-                <span class="flow-arrow" aria-hidden="true">↓</span>
-                <div class="flow-node"><strong>Artifact checker and isolated runner</strong></div>
+                </dl>
+                <div class="ecosystem-outcome"><h3>Artifact checker and isolated runner</h3></div>
             </figure>
         </header>
 
