@@ -1,3 +1,11 @@
+.procedure-outputs {
+    padding-inline-start: 1.4em;
+}
+
+.procedure-outputs li + li {
+    margin-top: .35em;
+}
+
 .procedure-flow {
     max-width: 48rem;
     margin: 2rem 0 0;

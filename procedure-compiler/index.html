@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Procedure Compiler | Reckoning Machines</title>
-    <meta name="description" content="Explore the design for turning an analytical methodology into an approved, repeatable procedure while preserving exceptions and analyst judgment.">
+    <meta name="description" content="Procedure Compiler turns an elaborate prompt into code, focused prompts, questions for human review and a mapping back to the instructions. Revisions preserve what still applies.">
     <link rel="canonical" href="https://reckoningmachines.com/procedure-compiler/">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/compiler/compiler.css">
@@ -20,9 +20,16 @@
     <main id="main" class="container compiler-brief">
         <header class="compiler-hero brief-hero">
             <p class="compiler-product-name"><span class="cc-mark" aria-hidden="true">pc</span> Procedure Compiler</p>
-            <h1>Put your analytical method to work.</h1>
-            <p class="compiler-intro">A forecasting manual captures decisions your team has already made. Which disclosures count? When does a rule apply? When does an exception call for an analyst? The aim of Procedure Compiler is to turn those decisions into a reusable procedure that your methodology owner approves.</p>
-            <p class="compiler-intro">We have documented the architecture and a bank forecasting methodology for evaluating it. Implementation is on hold. The example below illustrates the behavior the design calls for.</p>
+            <h1>Give PC an elaborate prompt.</h1>
+            <p class="compiler-intro">Here’s what you get back.</p>
+            <ul class="compiler-intro procedure-outputs">
+                <li>Executable code for established rules and calculations.</li>
+                <li>Smaller, focused prompts for the remaining judgment tasks.</li>
+                <li>Questions about material ambiguities that require human resolution.</li>
+                <li>A mapping from the original instructions to the generated behavior.</li>
+            </ul>
+            <p class="compiler-intro">When you revise the prompt, PC preserves what remains valid and regenerates what needs to change.</p>
+            <p class="compiler-intro">We estimate <strong>20–50% token savings</strong> on large, unstructured prompts.</p>
             <figure class="procedure-flow" aria-label="Procedure compilation flow">
                 <div class="flow-node"><strong>Source + rulings + host contract</strong></div>
                 <span class="flow-arrow" aria-hidden="true">↓</span>
@@ -57,13 +64,14 @@
                 </article>
                 <article>
                     <h3>Starting from quarterly guidance</h3>
-                    <p>If the bank’s guidance already covers the full target quarter, its figure includes those two days. The approved procedure would skip the adjustment and record the guidance and the exception that justified that choice.</p>
+                    <p>If the bank’s guidance already covers the full target quarter, its figure includes those two days. The procedure skips the adjustment and records the guidance that justifies the exception.</p>
                 </article>
             </div>
         </section>
 
         <section class="compiler-section" id="method">
-            <h2>How the proposed procedure would work</h2>
+            <h2>How the procedure works</h2>
+            <p>Procedure Compiler is nearly complete. We use a bank forecasting methodology to illustrate the steps below.</p>
             <dl class="knowledge-layers workspace-flow">
                 <div><dt>Interpret the source</dt><dd>Each rule, exception and permitted alternative points back to a passage in the manual. A reviewer checks that the proposed procedure preserves its meaning.</dd></div>
                 <div><dt>Approve the method</dt><dd>The methodology owner resolves material ambiguities and approves an exact version for a defined use. A change in interpretation requires a new approval.</dd></div>
