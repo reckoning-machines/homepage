@@ -1,3 +1,7 @@
+.procedure-result {
+    color: var(--brass);
+}
+
 .procedure-outputs {
     padding-inline-start: 1.4em;
 }
