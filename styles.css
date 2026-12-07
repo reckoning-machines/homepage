@@ -201,7 +201,7 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
 #ecosystem-title { max-width: none; }
 .ecosystem-map {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     margin-top: clamp(28px, 4vw, 52px);
     text-align: center;
 }
@@ -232,7 +232,7 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
 .ecosystem-execution::before, .ecosystem-outcome::before { margin-bottom: 12px; }
 .ecosystem-outcome { margin-top: 12px; }
 .ecosystem-outcome h3 { color: var(--brass); }
-@media (max-width: 700px) {
+@media (max-width: 900px) {
     .ecosystem-map { display: block; text-align: left; }
     .ecosystem-map > div { padding: 16px 0 16px 18px; border-left: 1px solid var(--brass-2); border-top: 1px solid var(--line); }
     .ecosystem-map dt { font: 500 16px/1.4 var(--font-sans); }
@@ -250,9 +250,6 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
 .movement { padding-block: clamp(48px, 5vw, 76px); }
 .movement .eyebrow { font-size: 14px; color: var(--brass); margin-bottom: 14px; }
 .columns { margin-top: 32px; }
-@media (min-width: 901px) {
-    .ecosystem-products { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
-}
 .products .column { display: flex; flex-direction: column; align-items: flex-start; }
 .product-example { width: 100%; }
 .product-example figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-dim); }
