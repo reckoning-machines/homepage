@@ -274,3 +274,13 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
     .home .top-nav .cta { padding-inline: 0; border: 0; }
     .home .hero { padding-block: 44px 48px; }
 }
+
+/* Stock workup: the booking offer, directly under the hero */
+.workup { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px 56px; align-items: start; }
+.workup-body { max-width: 62ch; }
+.workup-body p + p { margin-top: 14px; }
+.movement .workup-terms { margin-top: 22px; font: 400 21px/1.3 var(--font-serif); color: var(--ink); }
+.workup .brass-button { margin-top: 22px; }
+@media (max-width: 900px) {
+    .workup { grid-template-columns: minmax(0, 1fr); }
+}
