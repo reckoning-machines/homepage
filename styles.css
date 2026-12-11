@@ -259,6 +259,9 @@ footer { border-top: 1px solid var(--line-soft); padding: 28px 0 44px; font-size
 .column .service-line { color: var(--ink); }
 .products h3 { border-top: 0; width: 100%; font-size: clamp(30px, 3vw, 40px); }
 .movement .column .product-tagline { margin-top: 2px; font: italic 24px/1.25 var(--font-serif); color: var(--brass); }
+.movement .column .patent-status { margin: 6px 0; font: 500 11px/1.4 var(--font-sans); letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-dim); }
+.movement .column .patent-status + .product-tagline { font: 400 18px/1.4 var(--font-serif); color: var(--ink); }
+.footer-patent-note { flex-basis: 100%; color: var(--ink-dim); }
 .products .card-link { margin-top: auto; }
 .products .column > p:last-of-type { margin-bottom: 16px; }
 .research-links ul { list-style: none; margin-top: 14px; }
